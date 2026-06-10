@@ -1,0 +1,6 @@
+{
+  "name": "麦当劳留言袋",
+  "description": "一个写留言、并且可以将卡片装入经典麦当劳餐袋中的趣味互动交互网页。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
